@@ -1,0 +1,40 @@
+  "chain_name": "CrystalMint DeFi",
+  "chain_id": 67123,
+  "symbol": "CRYS",
+  "decimals": 18,
+  "programming_language": "TypeScript",
+  
+  "supply": {
+    "genesis_supply": 10000000,
+    "max_supply": 50000000,
+    "circulating_supply": 10000000
+  },
+  
+  "block_details": {
+    "block_time": 5,
+    "block_reward": 20,
+    "halving_interval": 210000,
+    "halving_count": 0,
+    "current_block_reward": 20
+  },
+  
+  "consensus": {
+    "type": "Liquid Proof of Stake",
+    "validators": 21,
+    "minimum_stake": 50000
+  },
+  
+  "network": {
+    "network_type": "testnet",
+    "launch_date": "2026-02-20",
+    "rpc_url": "https://crystalmint.testnet.canopy.network",
+    "explorer_url": "https://explorer.crystalmint.network"
+  },
+  
+  "project_info": {
+    "creator": "Misagh95",
+    "github": "https://github.com/Misagh95",
+    "description": "Transparent DeFi platform with zero hidden fees",
+    "category": "DeFi"
+  }
+}
